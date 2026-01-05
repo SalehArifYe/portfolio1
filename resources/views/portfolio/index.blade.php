@@ -4,25 +4,19 @@
 @section('meta_description', 'مطور Full Stack متخصص في Flutter و Laravel. خبرة في بناء تطبيقات حديثة مع واجهات Responsive وAnimations سلسة.')
 
 @section('content')
-    <!-- Hero Section -->
     <x-sections.hero :profile="$profile" />
     
-    <!-- About Section -->
     <x-sections.about :profile="$profile" />
     
-    <!-- Skills Section -->
     <x-sections.skills :skills="$skills" />
     
-    <!-- Projects Section -->
     <x-sections.projects :projects="$projects" />
     
-    <!-- Contact Section -->
     <x-sections.contact :profile="$profile" />
 @endsection
 
 @push('scripts')
 <script>
-    // Smooth scroll behavior
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         anchor.addEventListener('click', function (e) {
             e.preventDefault();
@@ -36,7 +30,6 @@
         });
     });
     
-    // Active navigation highlighting
     window.addEventListener('scroll', () => {
         const sections = document.querySelectorAll('section[id]');
         const navLinks = document.querySelectorAll('.nav-link');
